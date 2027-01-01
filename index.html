@@ -800,6 +800,12 @@ footer strong {
 
 </style>
 
+
+<style id="translation-style">
+.translation-choice{display:flex;align-items:center;gap:6px;color:var(--green);font-size:13px;font-weight:700;white-space:nowrap}
+.translation-choice select{border:1px solid #c9d6cd;border-radius:4px;background:#fff;color:var(--green);padding:7px 5px;font:inherit;cursor:pointer}
+.translation-choice select:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+</style>
 </head>
 
 <body>
@@ -828,6 +834,8 @@ BROTHER INTERIORS
 <a href="#contact">Contact</a>
 <a class="nav-cta" href="tel:+91 9363560360">Call Now</a>
 </nav>
+<div class="translation-choice"><label for="siteLanguage">Language / மொழி</label><select id="siteLanguage" aria-label="Website language"><option value="en">English</option><option value="ta">தமிழ்</option></select></div>
+
 
 </div>
 
@@ -2020,5 +2028,41 @@ function closeGallery() {
 
 </script>
 
+
+<script id="translation-script">
+(function(){
+ const translations = {"Home": "முகப்பு", "Our Work": "எங்கள் பணிகள்", "About": "எங்களைப் பற்றி", "Contact": "தொடர்பு", "Call Now": "இப்போது அழைக்கவும்", "Smart spaces. Quality finishing.": "சிறந்த இடங்கள். தரமான நேர்த்தி.", "PVC Doors & Cupboard Works Made for Your Home.": "உங்கள் வீட்டிற்கேற்ற PVC கதவுகள் மற்றும் அலமாரி வேலைகள்.", "Bring a neat, practical and beautiful finish to your space with dependable PVC, UPVC, mosquito net and aluminium work. Quality service at affordable prices in and around Cuddalore.": "நம்பகமான PVC, UPVC, கொசுவலை மற்றும் அலுமினிய வேலைகள் மூலம் உங்கள் இடத்தை அழகாகவும் பயனுள்ளதாகவும் மாற்றுங்கள். கடலூர் மற்றும் சுற்றுப்புறங்களில் மலிவு விலையில் தரமான சேவை.", "Get in Touch": "எங்களைத் தொடர்புகொள்ளுங்கள்", "Experience": "அனுபவம்", "Affordable Pricing": "மலிவான விலை", "Careful Finishing": "நேர்த்தியான வேலைப்பாடு", "Work That Fits Your Space": "உங்கள் இடத்திற்கேற்ற வேலைப்பாடுகள்", "Choose a service to explore our completed work, photos and videos.": "எங்கள் முடிக்கப்பட்ட பணிகள், புகைப்படங்கள் மற்றும் வீடியோக்களைப் பார்க்க ஒரு சேவையைத் தேர்ந்தெடுக்கவும்.", "PVC Works": "PVC வேலைகள்", "UPVC Works": "UPVC வேலைகள்", "Mosquito Net Services": "கொசுவலை சேவைகள்", "Aluminium Works": "அலுமினிய வேலைகள்", "Explore our PVC cupboard and interior works.": "எங்கள் PVC அலமாரி மற்றும் உள்அலங்காரப் பணிகளைப் பாருங்கள்.", "Explore our UPVC door and window works.": "எங்கள் UPVC கதவு மற்றும் ஜன்னல் பணிகளைப் பாருங்கள்.", "View our mosquito net service work.": "எங்கள் கொசுவலைப் பணிகளைப் பாருங்கள்.", "Explore our aluminium door and fitting works.": "எங்கள் அலுமினியக் கதவு மற்றும் பொருத்தும் பணிகளைப் பாருங்கள்.", "← Back to Categories": "← வகைகளுக்குத் திரும்பு", "Our Completed Work": "நாங்கள் முடித்த பணிகள்", "Photo Gallery": "புகைப்படத் தொகுப்பு", "Browse our work photos and videos.": "எங்கள் பணிகளின் புகைப்படங்களையும் வீடியோக்களையும் பாருங்கள்.", "All Media": "அனைத்தும்", "📷 Photos": "📷 புகைப்படங்கள்", "▶ Videos": "▶ வீடியோக்கள்", "Tap any photo to zoom. Use the left and right arrows to browse photos in full screen.": "பெரிதாக்க எந்தப் புகைப்படத்தையும் தொடவும். முழுத்திரையில் புகைப்படங்களைப் பார்க்க இடது மற்றும் வலது அம்புகளைப் பயன்படுத்தவும்.", "About Brother Interiors": "பிரதர் இன்டீரியர்ஸ் பற்றி", "Reliable Work. Honest Pricing. A Finish You’ll Appreciate.": "நம்பகமான வேலை. நியாயமான விலை. மனநிறைவு தரும் நேர்த்தி.", "At Brother Interiors, we work to make your home spaces more useful and attractive through PVC, UPVC, mosquito net and aluminium works.": "பிரதர் இன்டீரியர்ஸில், PVC, UPVC, கொசுவலை மற்றும் அலுமினிய வேலைகள் மூலம் உங்கள் வீட்டை மேலும் பயனுள்ளதாகவும் அழகாகவும் மாற்றுகிறோம்.", "With 6 years of experience, we focus on understanding your needs, providing affordable options and completing each job with care.": "6 ஆண்டு அனுபவத்துடன், உங்கள் தேவைகளைப் புரிந்துகொண்டு, மலிவான தேர்வுகளை வழங்கி, ஒவ்வொரு பணியையும் கவனமாக முடிக்கிறோம்.", "6 Years’ Experience": "6 ஆண்டு அனுபவம்", "Practical work knowledge": "நடைமுறைப் பணி அறிவு", "Affordable Rates": "மலிவான கட்டணம்", "Value-conscious options": "செலவுக்கேற்ற தேர்வுகள்", "Quality Service": "தரமான சேவை", "Careful attention to work": "பணியில் முழுக் கவனம்", "Customer Focus": "வாடிக்கையாளருக்கு முன்னுரிமை", "Work based on your needs": "உங்கள் தேவைக்கேற்ற வேலை", "Years of Experience": "ஆண்டு அனுபவம்", "Helping customers with PVC, UPVC, mosquito net and aluminium work, with a focus on practical solutions and neat finishing.": "PVC, UPVC, கொசுவலை மற்றும் அலுமினிய வேலைகளில் பயனுள்ள தீர்வுகளையும் நேர்த்தியான வேலைப்பாட்டையும் வழங்குகிறோம்.", "Owner:": "உரிமையாளர்:", "Business:": "நிறுவனம்:", "Location:": "இடம்:", "Let's Discuss Your Work": "உங்கள் வேலை பற்றி பேசலாம்", "Contact Brother Interiors": "பிரதர் இன்டீரியர்ஸைத் தொடர்புகொள்ளுங்கள்", "Call us to discuss your PVC, UPVC, Mosquito Net or Aluminium requirements.": "உங்கள் PVC, UPVC, கொசுவலை அல்லது அலுமினியத் தேவைகளைப் பற்றி பேச எங்களை அழைக்கவும்.", "Shop Name": "கடையின் பெயர்", "Owner": "உரிமையாளர்", "Phone": "தொலைபேசி", "Address": "முகவரி", "WhatsApp Us": "வாட்ஸ்அப்பில் தொடர்புகொள்ளுங்கள்", "Visit Our Shop": "எங்கள் கடைக்கு வாருங்கள்", "Find Us on Google Maps": "கூகுள் மேப்ஸில் எங்களைக் கண்டறியுங்கள்", "PVC cupboard and interior work photos and videos.": "PVC அலமாரி மற்றும் உள்அலங்காரப் பணிகளின் புகைப்படங்கள் மற்றும் வீடியோக்கள்.", "UPVC door and window work photos and videos.": "UPVC கதவு மற்றும் ஜன்னல் பணிகளின் புகைப்படங்கள் மற்றும் வீடியோக்கள்.", "Mosquito net service work photos and videos.": "கொசுவலைப் பணிகளின் புகைப்படங்கள் மற்றும் வீடியோக்கள்.", "Aluminium door and fitting work photos and videos.": "அலுமினியக் கதவு மற்றும் பொருத்தும் பணிகளின் புகைப்படங்கள் மற்றும் வீடியோக்கள்.", "No photos or videos available in this section yet.": "இந்தப் பகுதியில் இன்னும் புகைப்படங்களோ வீடியோக்களோ இல்லை.", "6 Years": "6 ஆண்டுகள்", "Call 9363560360": "9363560360 அழைக்கவும்"};
+ const originals = new WeakMap();
+ let language = 'en';
+ function norm(t){return t.replace(/\s+/g,' ').trim();}
+ function translateText(node){
+   if(!node.parentElement || node.parentElement.closest('script,style,select,option,.translation-choice')) return;
+   const raw = node.nodeValue, key = norm(raw);
+   if(!key) return;
+   if(!originals.has(node)) originals.set(node,raw);
+   const english = originals.get(node), englishKey=norm(english);
+   const translated=translations[englishKey];
+   if(!translated) return;
+   const target = language==='ta' ? english.replace(englishKey,translated) : english;
+   if(node.nodeValue!==target) node.nodeValue=target;
+ }
+ function walk(root){
+   if(root.nodeType===3){translateText(root);return;}
+   if(root.nodeType!==1 || root.matches('script,style,select,option')) return;
+   const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+   const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+   nodes.forEach(translateText);
+ }
+ function refresh(){walk(document.body);document.documentElement.lang=language;}
+ document.getElementById('siteLanguage').addEventListener('change',function(){language=this.value==='ta'?'ta':'en';refresh();});
+ const observer=new MutationObserver(function(records){
+   records.forEach(function(record){
+     if(record.type==='childList')record.addedNodes.forEach(walk);
+     else if(record.type==='characterData')translateText(record.target);
+   });
+ });
+ observer.observe(document.body,{childList:true,subtree:true,characterData:true});
+})();
+</script>
 </body>
 </html>
